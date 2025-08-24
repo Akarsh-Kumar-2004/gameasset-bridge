@@ -34,6 +34,7 @@ cp ../contract.clar contracts/gameasset-bridge.clar
 
 # Run tests
 clarinet test
+
 4. Deploy to Testnet
 bash# Configure your deployment
 clarinet deployments generate --testnet
