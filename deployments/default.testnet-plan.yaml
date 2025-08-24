@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: contract112
+            expected-sender: STCYSPRN5BECSD2NAMDS9203Q3DNCVT842Q0DBMY
+            cost: 77900
+            path: "contracts\\contract112.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
